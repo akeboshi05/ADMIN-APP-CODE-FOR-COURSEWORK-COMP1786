@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Expense Tracker Admin</string>
+    <string name="title_project_management">PROJECT MANAGEMENT</string>
+    <string name="hint_project_id">Project ID / Code</string>
+    <string name="hint_project_name">Project Name</string>
+    <string name="hint_description">Project Description</string>
+    <string name="hint_start_date">Start Date *</string>
+    <string name="hint_end_date">End Date *</string>
+    <string name="hint_manager">Project Manager / Owner *</string>
+    <string name="hint_budget">Project Budget *</string>
+    <string name="btn_save">SAVE PROJECT</string>
+    <string name="label_project_status">Project Status *</string>
+    <string name="hint_special_requirements">Special Requirements (Optional)</string>
+    <string name="hint_project_priority">Project Priority (Creative Field)</string>
+    <string name="date_format">%1$02d/%2$02d/%3$d</string>
+    <string name="btn_view_all">VIEW ALL PROJECTS</string>
+    <string name="display_id">ID: %1$s</string>
+    <string name="display_budget">$%1$s</string>
+    <string name="btn_update">UPDATE PROJECT</string>
+</resources>

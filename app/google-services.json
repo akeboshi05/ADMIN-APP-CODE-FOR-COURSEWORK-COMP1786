@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "242905393541",
+    "firebase_url": "https://expensetracker-3a9fc-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "expensetracker-3a9fc",
+    "storage_bucket": "expensetracker-3a9fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242905393541:android:bd9d5d8348d0b286577cec",
+        "android_client_info": {
+          "package_name": "com.example.expensetrackeradmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARaybVaAyMy8QgCjB2acsla4mHcIWLBPg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
